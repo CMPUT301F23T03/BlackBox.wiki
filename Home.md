@@ -5,5 +5,5 @@ Welcome to the BlackBox wiki!
 | Peter Thai  | Content Cell  |
 | Riley Kinahan  | Content Cell  |
 | Andy Tran  | Content Cell  |
-| Sheik | Content Cell  |
+| Sheikh Safwan Hossain | Content Cell  |
 | Riley Kinahan  | Content Cell  |
