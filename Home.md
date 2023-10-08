@@ -1,5 +1,6 @@
 Welcome to the BlackBox wiki!
 
+# Members
 |     Name      |      CCID     |
 | ------------- | ------------- |
 | Peter Thai  | pwthai  |
@@ -8,3 +9,9 @@ Welcome to the BlackBox wiki!
 | Sheikh Safwan Hossain | sheikhsa  |
 | Viet Chu  | vchu1   |
 | Abhinav Parbhakar | parbhaka   |
+
+# Meeting Minutes
+
+# Project Milestones
+
+# Misc
