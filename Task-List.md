@@ -1,5 +1,5 @@
 - [ ] Create Product Backlog
-> Test
+> - [ ] Test
 - [ ] UI mockup
 - [ ] UI Storyboard
 - [ ] Object-Oriented Analysis
