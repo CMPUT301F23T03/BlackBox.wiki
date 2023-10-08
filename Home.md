@@ -14,6 +14,6 @@ Welcome to the BlackBox wiki!
 
 # Project Milestones
 * Part 1
-> * Test
+> * [Test](https://github.com/CMPUT301F23T03/BlackBox/blob/main/doc/team.txt)
 
 # Misc
