@@ -2,8 +2,9 @@ Welcome to the BlackBox wiki!
 
 |     Name      |      CCID     |
 | ------------- | ------------- |
-| Peter Thai  | Content Cell  |
-| Riley Kinahan  | Content Cell  |
-| Andy Tran  | Content Cell  |
-| Sheikh Safwan Hossain | Content Cell  |
-| Riley Kinahan  | Content Cell  |
+| Peter Thai  | pwthai  |
+| Riley Kinahan  | rdkinaha  |
+| Andy Tran  | aqtran |
+| Sheikh Safwan Hossain | sheikhsa  |
+| Viet Chu  | vchu1   |
+| Abhinav Parbhakar | parbhaka   |
