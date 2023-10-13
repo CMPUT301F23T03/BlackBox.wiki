@@ -1,4 +1,5 @@
-# Example
+# Example (h1)
+## Example (h2)
 |Responsibilities|Collaborators|
 | ------------- | ------------- |
 | Aenean ac convallis velit. Donec sit amet condimentum ligula. Vivamus fringilla libero sapien, non commodo elit eleifend quis. |Lorem|
