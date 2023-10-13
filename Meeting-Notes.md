@@ -1,7 +1,6 @@
-# Meeting Notes
-## Thursday, Oct 12, 2023
+# Thursday, Oct 12, 2023
 
-Attendance
+## Attendance
 - [x] Peter Thai
 - [x] Riley Kinahan
 - [x] Andy Tran
