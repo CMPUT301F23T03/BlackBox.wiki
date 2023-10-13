@@ -10,8 +10,8 @@ Welcome to the BlackBox wiki!
 | Viet Chu  | vchu1   |
 | Abhinav Parbhakar | parbhaka   |
 
-# Meeting Minutes
-> * 12-October-2023
+# Meeting Notes
+> * [12-October-2023](https://github.com/CMPUT301F23T03/BlackBox/wiki/Meeting-Notes#thursday-oct-12-2023)
 
 # Project Milestones
 * Part 1
