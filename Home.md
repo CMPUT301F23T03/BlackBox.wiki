@@ -11,12 +11,16 @@ Welcome to the BlackBox wiki!
 | Abhinav Parbhakar | parbhaka   |
 
 # Meeting Minutes
+> * 12-October-2023
 
 # Project Milestones
 * Part 1
 > * [Team](https://github.com/CMPUT301F23T03/BlackBox/blob/main/doc/team.txt)
 
 * Part 2
+> * UML Diagram
+> * Storyboard
+> * Backlog
 
 * Part 3
 
