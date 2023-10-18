@@ -18,8 +18,8 @@ Welcome to the BlackBox wiki!
 > * [Team](https://github.com/CMPUT301F23T03/BlackBox/blob/main/doc/team.txt)
 
 ### Part 2 : Preparation
-> * [UI Mockup and Storyboard](https://github.com/CMPUT301F23T03/BlackBox/wiki)
-> * [Object-Oriented Analysis (CRC)](https://github.com/CMPUT301F23T03/BlackBox/wiki)
+> * [UI Mockup and Storyboard](https://github.com/CMPUT301F23T03/BlackBox/wiki/UI-Mockup-and-Storyboard)
+> * [Object-Oriented Analysis (CRC cards)](https://github.com/CMPUT301F23T03/BlackBox/wiki/CRC-Cards)
 
 ### Part 3 : Half-Way Checkpoint
 
