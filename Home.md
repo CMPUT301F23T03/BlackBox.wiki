@@ -14,13 +14,13 @@ Welcome to the BlackBox wiki!
 > * [12-October-2023](https://github.com/CMPUT301F23T03/BlackBox/wiki/Meeting-Notes#thursday-oct-12-2023)
 
 # Project Milestones
-* Part 1
+## Part 1
 > * [Team](https://github.com/CMPUT301F23T03/BlackBox/blob/main/doc/team.txt)
 
-* Part 2 : Preparation
+## Part 2 : Preparation
 > * [UI Mockup and Storyboard](https://github.com/CMPUT301F23T03/BlackBox/wiki)
 > * [Object-Oriented Analysis (CRC)](https://github.com/CMPUT301F23T03/BlackBox/wiki)
 
-* Part 3 : Half-Way Checkpoint
+## Part 3 : Half-Way Checkpoint
 
-* Part 4 : Final Checkpoint
+## Part 4 : Final Checkpoint
