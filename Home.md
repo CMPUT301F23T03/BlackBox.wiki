@@ -17,11 +17,10 @@ Welcome to the BlackBox wiki!
 * Part 1
 > * [Team](https://github.com/CMPUT301F23T03/BlackBox/blob/main/doc/team.txt)
 
-* Part 2
-> * UML Diagram
-> * Storyboard
-> * Backlog
+* Part 2 : Preparation
+> * [UI Mockup and Storyboard] (https://github.com/CMPUT301F23T03/BlackBox/wiki/Home)
+> * [Object-Oriented Analysis (CRC)] (https://github.com/CMPUT301F23T03/BlackBox/wiki/Home)
 
-* Part 3
+* Part 3 : Half-Way Checkpoint
 
-# Misc
+* Part 4 : Final Checkpoint
