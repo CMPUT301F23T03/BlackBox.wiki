@@ -41,3 +41,8 @@ Tags
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/fc02e4ec-9287-4b12-b98a-4738b17667aa)
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/5a9a0e23-d256-481b-8480-8e0bcbacf1da)
 
+Sorting and Filtering
+
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/04fe0152-ae5c-4744-9b98-9822fe2757a5)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/34730b0b-bdcc-4aa7-a3d9-89abeed363dd)
+
