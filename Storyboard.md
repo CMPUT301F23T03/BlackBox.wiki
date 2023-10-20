@@ -11,7 +11,8 @@
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/9c6748ac-ee0b-4cb7-8739-17074d5ee51b)
 
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/97208477-36f0-43e1-94b0-f019d265ff58)
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/7a76a7e0-f0d6-47e0-8b2a-b5b3e149349a)
+
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/eac56c2f-26a8-4d07-b407-82672893f0d1)
 
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/661e02bb-6c0a-407b-9032-734d42a1b4a8)
 
