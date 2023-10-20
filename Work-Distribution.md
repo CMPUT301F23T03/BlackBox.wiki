@@ -4,7 +4,7 @@
 > * Helped with the Project Backlog
 > * Helped with the CRC cards
 > * Helped with Storyboard
->  *Helped with updating GitHub page
+> * Helped with updating GitHub page
 
 ## Peter Thai (CCID: pwthai)
 > * Helped with CRC
