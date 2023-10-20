@@ -26,5 +26,9 @@ Add Item
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/132b5d67-09c8-41d9-a22f-d496657fe5c0)
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/f1f68258-a1bc-4356-a70a-bfde7732af3d)
 
+Scanning
+
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/b2e3a4e3-6411-4835-ac15-cc55bacfd5f6)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/c7e60743-80a1-4d42-bb29-d699b9acb825)
 
 
