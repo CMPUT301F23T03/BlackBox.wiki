@@ -1,3 +1,0 @@
-## Screen Mockup
-
-## Storyboard
