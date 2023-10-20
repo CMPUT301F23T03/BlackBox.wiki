@@ -26,3 +26,19 @@
 | Communicates changes made to items to the BlackBoxDB. | NavigationController |
 | Displays the selected item's informations on the input fields if the user is editing an existing item. | ConfirmDeleteActivity |
 | Notifies the Item class to update its values when changes are made. |  |
+
+## InventoryViewController
+| Responsibilities | Collaborators |
+| --- | --- |
+| Defines a dialog pop-up interface that can be implemented by other activities. | Item |
+| Sorts the items in the InventoryList based on various criteria | BlackBoxDB |
+| Sends the sorted or unsorted InventoryList to the InventoryActivity for display. | InventoryActivity |
+| Allows user to search for items through any category | InventorySearchActivity |
+|  | InventoryListAdapter |
+
+## InventorySearchActivity
+| Responsibilities | Collaborators |
+| --- | --- |
+| Gets user input and call a query to database to retrieve list of items with matching keywords in the description | BlackBoxDB |
+| Update the view on the app to display the new list of items | InventoryViewController |
+|  |  |
