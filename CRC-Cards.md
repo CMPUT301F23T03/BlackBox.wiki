@@ -7,4 +7,4 @@
 | Displays a button for adding a new item. | NavigationController |
 | Allows the user to multi-select the items and perform operations on them: deleting the items and editings tags. | BlackBoxDB |
 | Allows the user to edit each item by clicking on one. | ConfirmDeleteActivity |
-| Allos the user to log out and view profile by clicking on the profile picture. |  |
+| Allows the user to log out and view profile by clicking on the profile picture. |  |
