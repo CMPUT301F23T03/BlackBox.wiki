@@ -19,7 +19,8 @@ Welcome to the BlackBox wiki!
 > * [Team](https://github.com/CMPUT301F23T03/BlackBox/blob/main/doc/team.txt)
 
 ### Part 2 : Preparation
-> * [UI Mockup and Storyboard](https://github.com/CMPUT301F23T03/BlackBox/wiki/Storyboard)
+> * [Storyboard]
+https://github.com/CMPUT301F23T03/BlackBox/wiki/Storyboard
 > * [Object-Oriented Analysis (CRC cards)](https://github.com/CMPUT301F23T03/BlackBox/wiki/CRC-Cards)
 > * [Work distribution](https://github.com/CMPUT301F23T03/BlackBox/wiki/Work-Distribution)
 
