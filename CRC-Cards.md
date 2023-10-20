@@ -57,7 +57,7 @@
 | Keeps a reference to an image |  |
 
 
-# DATABASE
+# Database
 ## BlackBoxDB
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -71,7 +71,7 @@
 | Responsibilities | Collaborators |
 | Connects to the Firebase Firestore database | BlackBoxDB |
 
-# TAGS
+# Tags
 ## Tag
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -108,7 +108,7 @@
 | Displays the selected tag's informations on the input fields if the user is editing an existing tag. | NavigationController |
 | Notifies the tag class to update its values when changes are made. |  |
 
-# USER PROFILE AND SETTINGS
+# User Profile and Settings
 ## ProfileActivity
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -138,7 +138,7 @@
 | Makes the user to set a unique username | Authenticator |
 | Makes the user choose a "strong" password |  |
 
-# OTHER
+# Other
 ## NavigationController
 | Responsibilities | Collaborators |
 | --- | --- |
