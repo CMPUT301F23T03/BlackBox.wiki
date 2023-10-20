@@ -171,11 +171,11 @@
 ## ScanActivity
 | Responsibilities | Collaborators |
 | --- | --- |
-| Button to Camera | InventoryAddEditActivity |
-| Button to Gallery | Inventory DB |
-| Get the picture and retrieve Serial Number | DialogFragment |
-| Validate Serial Number | View |
-| pop-up fragment when Serial Number is invalid | NavigationController |
+| Button to Camera | Camera |
+| Button to Gallery | GalleryPicker |
+| Get the picture and retrieve Serial Number | |
+| Validate Serial Number | NavigationController |
+| pop-up fragment when Serial Number is invalid | DialogFragment |
 | Navigate the screen to a new InventoryAddEditActivity when Serial Number is valid | InventoryAddEditActivity |
 
 
