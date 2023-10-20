@@ -31,4 +31,13 @@ Scanning
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/b2e3a4e3-6411-4835-ac15-cc55bacfd5f6)
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/c7e60743-80a1-4d42-bb29-d699b9acb825)
 
+Settings
+
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/3c1e6dd9-8c39-445c-a881-41c9c9bfdf56)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/3eb068ca-e7fb-4d73-b3d6-93fe53f5fbc6)
+
+Tags 
+
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/fc02e4ec-9287-4b12-b98a-4738b17667aa)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/5a9a0e23-d256-481b-8480-8e0bcbacf1da)
 
