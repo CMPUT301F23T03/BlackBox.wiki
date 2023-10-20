@@ -15,7 +15,7 @@
 ## Riley Kinahan (CCID: rdkinaha)
 > * Helped with a majority of Backlog
 > * Helped with Storyboard
-> *Helped with a majority of the CRC cards
+> * Helped with a majority of the CRC cards
 > * Helped with UI mockup
 
 ## Andy Tran (CCID: aqtran)
