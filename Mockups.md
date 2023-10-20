@@ -6,7 +6,7 @@ Home Page
 
 Login
 
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/dc899c71-7e13-4c16-8852-3077bee28a0e)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/534a585b-71de-4e08-a157-987f50b96938)
 
 Profile
 
@@ -14,7 +14,7 @@ Profile
 
 View Item
 
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/b7086883-257d-400b-b43b-90c3d7038daa)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/c11a0336-7a8d-4231-8c99-8acfaa7ba419)
 
 Edit Item
 
