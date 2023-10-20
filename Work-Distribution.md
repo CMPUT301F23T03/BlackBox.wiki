@@ -1,8 +1,8 @@
 # Project Part 2
 
 ## Abhinav Parbhakar (CCID: parbhaka)
-> Helped with the Project Backlog
-> Helped with the CRC cards
+> * Helped with the Project Backlog
+> * Helped with the CRC cards
 > Helped with Storyboard
 > Helped with updating GitHub page
 
