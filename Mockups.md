@@ -9,3 +9,7 @@ Login
 Profile
 
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/86e1dad8-2fb0-49c0-a268-6edcd27c388c)
+
+View Item
+
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/b7086883-257d-400b-b43b-90c3d7038daa)
