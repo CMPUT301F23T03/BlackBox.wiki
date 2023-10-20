@@ -37,9 +37,8 @@
 
 ### Managing Tags
 
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/72779696/a394c199-c875-4616-bd50-9cb0a6dd45cf)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/72779696/9acf13ac-7aab-49aa-9736-c86296f8e213)
 
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/72779696/51e1692b-3a3f-4dbd-9cb8-67972a8a2298)
 
 ### Editing Item
 
