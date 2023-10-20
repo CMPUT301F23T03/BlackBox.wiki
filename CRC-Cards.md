@@ -1,6 +1,5 @@
-# Inventory  |
-| --- | --- |
-|  |  |
+# Inventory  
+
 | InventoryActivity |  |
 | Responsibilities | Collaborators |
 | Displays a list of household items from the ItemList | InventorySearchActivity |
