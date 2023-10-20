@@ -1,4 +1,4 @@
-# Thursday, Oct 12, 2023
+# Thursday, Oct 17, 2023
 
 ## Attendance
 - [x] Peter Thai
@@ -21,5 +21,29 @@
 * Update the Github wiki with the requirements
 * Work on CRC cards 
 * Assign work amongst members
+
+
+# Thursday, Oct 19, 2023
+
+## Attendance
+- [x] Peter Thai
+- [x] Riley Kinahan
+- [x] Andy Tran
+- [x] Sheikh Safwan Hossain
+- [x] Viet Chu
+- [x] Abhinav Parbhakar
+
+## Meeting Minutes
+* TA provided feedback on the story-board and UI Mock up
+* Said that what we had was sufficient for both of those Items.
+* Asked him about the specifications of the scanning functionality.
+* Talked about what is still left to do for the project.
+
+## Next Step
+* Submit Project Part 2.
+* Add CRC cards to GitHub.
+* Add Work Distribution to the GitHub as well.
+
+
 
 
