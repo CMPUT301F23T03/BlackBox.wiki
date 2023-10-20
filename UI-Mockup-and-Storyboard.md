@@ -31,9 +31,7 @@
 
 ### Adding an Item
 
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/72779696/b79906eb-a736-4755-b7f3-c777f283fcf8)
-
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/72779696/2cd15085-d3b9-460a-8b7a-ee6274a6e79f)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/72779696/da00c833-bebe-4e48-92f7-7bb7f0de6b20)
 
 ### Managing Tags
 
