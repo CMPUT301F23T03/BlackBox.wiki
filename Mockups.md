@@ -13,3 +13,15 @@ Profile
 View Item
 
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/b7086883-257d-400b-b43b-90c3d7038daa)
+
+Edit Item
+
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/29ed3894-d4b8-4a66-ae15-e46c492059fd)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/87b60df5-97db-4606-a6a1-179d63e6f290)
+
+Add Item
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/132b5d67-09c8-41d9-a22f-d496657fe5c0)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/f1f68258-a1bc-4356-a70a-bfde7732af3d)
+
+
+
