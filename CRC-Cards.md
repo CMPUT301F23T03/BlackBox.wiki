@@ -1,4 +1,4 @@
-| INVENTORY |  |
+
 | --- | --- |
 |  |  |
 | InventoryActivity |  |
