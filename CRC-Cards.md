@@ -1,6 +1,6 @@
 # Inventory  
 
-| InventoryActivity |  |
+| | InventoryActivity |  |
 | Responsibilities | Collaborators |
 | Displays a list of household items from the ItemList | InventorySearchActivity |
 | Displays the total value of all displayed items. | InventoryViewController |
