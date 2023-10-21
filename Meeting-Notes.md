@@ -1,4 +1,4 @@
-# Thursday, Oct 17, 2023
+# Thursday, Oct 12, 2023
 
 ## Attendance
 - [x] Peter Thai
