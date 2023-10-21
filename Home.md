@@ -11,7 +11,7 @@ Welcome to the BlackBox wiki!
 | Abhinav Parbhakar | parbhaka   |
 
 # Meeting Notes
-> * [17-October-2023](https://github.com/CMPUT301F23T03/BlackBox/wiki/Meeting-Notes#thursday-oct-17-2023)
+> * [12-October-2023](https://github.com/CMPUT301F23T03/BlackBox/wiki/Meeting-Notes#thursday-oct-17-2023)
 > * [19-October-2023](https://github.com/CMPUT301F23T03/BlackBox/wiki/Meeting-Notes#thursday-oct-19-2023)
 
 # Project Milestones
