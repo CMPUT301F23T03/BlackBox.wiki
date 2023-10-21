@@ -69,6 +69,7 @@
 
 ## BlackBoxDBConnector
 | Responsibilities | Collaborators |
+| --- | --- |
 | Connects to the Firebase Firestore database | BlackBoxDB |
 
 # Tags
