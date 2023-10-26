@@ -2,8 +2,8 @@
 - [x] Peter Thai
 - [x] Riley Kinahan
 - [x] Andy Tran
-- [] Sheikh Safwan Hossain
-- [] Viet Chu
+- [ ] Sheikh Safwan Hossain
+- [ ] Viet Chu
 - [x] Abhinav Parbhakar
 
 ## Meeting Minutes
