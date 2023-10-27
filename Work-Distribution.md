@@ -19,14 +19,14 @@
 > * Helped add things to the GitHub Wiki
 
 ## Andy Tran (CCID: aqtran)
-> * Helped with Backlog discussion
+> * Helped with Backlog
 > * Helped with CRC cards
 > * Helped with UI mockup
 
 ## Sheikh Safwan Hossain (CCID: sheikhsa)
 > * Helped with Backlog
 > * Helped with UI mockup
-> * Helped with CRC cards discussion
+> * Helped with CRC cards
 
 ## Viet Chu (CCID: vchu1)
 > * Helped with Storyboard
