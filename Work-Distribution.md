@@ -14,7 +14,7 @@
 > * Helped with creating the Storyboard
 > * Helped with a majority of the CRC cards
 > * Helped with UI mockup
-> * Helped add things to the GitHub
+> * Helped add things to the GitHub Wiki
 
 ## Andy Tran (CCID: aqtran)
 > * Helped with CRC cards
