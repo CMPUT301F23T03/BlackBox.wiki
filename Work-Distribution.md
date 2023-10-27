@@ -6,7 +6,7 @@
 > * Helped with CRC cards
 
 ## Peter Thai (CCID: pwthai)
-> * Helped with CRC
+> * Helped with Backlog
 > * Helped with Storyboard 
 > * Helped with CRC cards
 > * Helped with UI mockup
