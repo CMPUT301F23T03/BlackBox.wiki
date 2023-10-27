@@ -19,6 +19,7 @@
 > * Helped add things to the GitHub Wiki
 
 ## Andy Tran (CCID: aqtran)
+> * Helped with Backlog discussion
 > * Helped with CRC cards
 > * Helped with UI mockup
 
