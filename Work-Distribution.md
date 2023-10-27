@@ -2,6 +2,8 @@
 
 ## Abhinav Parbhakar (CCID: parbhaka)
 > * Helped with updating GitHub page
+> * Helped with UI mockup
+> * Helped with CRC cards
 
 ## Peter Thai (CCID: pwthai)
 > * Helped with CRC
