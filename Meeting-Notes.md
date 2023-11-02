@@ -44,7 +44,7 @@
 * Add CRC cards to GitHub.
 * Add Work Distribution to the GitHub as well.
 
-#Thursday, Oct 26, 2023
+# Thursday, Oct 26, 2023
 
 ## Attendance
 - [x] Peter Thai
