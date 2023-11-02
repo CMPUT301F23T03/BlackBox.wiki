@@ -64,4 +64,25 @@
 * Convert CRC cards to UML diagram
 * Sprint Plan & Review
 
+# Thursday, Nov 2, 2023
+
+## Attendance
+- [x] Peter Thai
+- [x] Riley Kinahan
+- [x] Andy Tran
+- [ ] Sheikh Safwan Hossain
+- [X] Viet Chu
+- [x] Abhinav Parbhakar
+
+## Meeting Minutes
+* Discussing Project Part 3
+* Reviewed Work Distribution
+* Decide who and how the UML diagram will be done
+
+## Next Step
+* Implement the Code the next halfway checkpoint (Code base of Prototype)
+* Code Documentation (Implement JavaDoc)
+* Unit Test Cases
+* Convert CRC cards to UML diagram
+* Sprint Plan & Review
 
