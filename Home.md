@@ -14,6 +14,7 @@ Welcome to the BlackBox wiki!
 > * [12-October-2023](https://github.com/CMPUT301F23T03/BlackBox/wiki/Meeting-Notes#thursday-oct-17-2023)
 > * [19-October-2023](https://github.com/CMPUT301F23T03/BlackBox/wiki/Meeting-Notes#thursday-oct-19-2023)
 > * [26-October-2023](https://github.com/CMPUT301F23T03/BlackBox/wiki/Meeting-Notes#thursday-oct-26-2023)
+> * [02-November-2023](https://github.com/CMPUT301F23T03/BlackBox/wiki/Meeting-Notes#thursday-nov-2-2023)
 
 # Project Milestones
 ### Part 1
