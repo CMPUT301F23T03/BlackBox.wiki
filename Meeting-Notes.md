@@ -51,7 +51,7 @@
 - [x] Riley Kinahan
 - [x] Andy Tran
 - [ ] Sheikh Safwan Hossain (excused)
-- [x] Viet Chu
+- [ ] Viet Chu
 - [x] Abhinav Parbhakar
 
 
@@ -73,7 +73,7 @@
 - [x] Riley Kinahan
 - [x] Andy Tran
 - [ ] Sheikh Safwan Hossain (excused)
-- [ ] Viet Chu
+- [X] Viet Chu
 - [x] Abhinav Parbhakar
 
 ## Meeting Minutes
