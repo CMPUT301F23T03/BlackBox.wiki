@@ -1,4 +1,4 @@
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/38886630/00f06ff2-d55d-4f5d-b668-cb9fc6178cbb)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/8822bc03-556d-4098-afdb-4489a93f130b)
 
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/2ff98f78-ecfe-49e8-8e68-b5d5ac1369f9)
 
@@ -6,7 +6,7 @@
 
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/b458da6c-ef30-40d9-ac6b-9f49486b86b5)
 
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/d862010e-4f7f-4b9d-ba65-95ac1d7a2868)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/1e9ff97c-8db1-44ac-9875-64b385a8ee12)
 
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/9c6748ac-ee0b-4cb7-8739-17074d5ee51b)
 
