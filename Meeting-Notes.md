@@ -50,7 +50,7 @@
 - [x] Peter Thai
 - [x] Riley Kinahan
 - [x] Andy Tran
-- [ ] Sheikh Safwan Hossain
+- [ ] Sheikh Safwan Hossain (excused)
 - [ ] Viet Chu
 - [x] Abhinav Parbhakar
 
@@ -64,25 +64,24 @@
 * Convert CRC cards to UML diagram
 * Sprint Plan & Review
 
-# Thursday, Nov 2, 2023
+# Thursday, Nov 10, 2023
 
 ## Attendance
 - [x] Peter Thai
 - [x] Riley Kinahan
 - [x] Andy Tran
-- [ ] Sheikh Safwan Hossain
+- [ ] Sheikh Safwan Hossain (excused)
 - [X] Viet Chu
 - [x] Abhinav Parbhakar
 
 ## Meeting Minutes
-* Discussing Project Part 3
-* Reviewed Work Distribution
-* Decide who and how the UML diagram will be done
+* Discussed final steps of Project Part 3
+* Co-ordinated remaining work of testing, uml, and mockup updates
+* Met afterwards online to complete work
 
 ## Next Step
-* Implement the Code the next halfway checkpoint (Code base of Prototype)
-* Code Documentation (Implement JavaDoc)
-* Unit Test Cases
-* Convert CRC cards to UML diagram
-* Sprint Plan & Review
+* Determine user stories for Part 4
+* Review performance and reflect on how we can have done better
+* Make plans for how to do better in next sprint 
+
 
