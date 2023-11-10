@@ -51,8 +51,9 @@
 - [x] Riley Kinahan
 - [x] Andy Tran
 - [ ] Sheikh Safwan Hossain (excused)
-- [ ] Viet Chu
+- [x] Viet Chu
 - [x] Abhinav Parbhakar
+
 
 ## Meeting Minutes
 * Discussing Project Part 3
@@ -63,6 +64,25 @@
 * Unit Test Cases
 * Convert CRC cards to UML diagram
 * Sprint Plan & Review
+
+# Thursday, Nov 2, 2023
+
+## Attendance
+
+- [x] Peter Thai
+- [x] Riley Kinahan
+- [x] Andy Tran
+- [ ] Sheikh Safwan Hossain (excused)
+- [ ] Viet Chu
+- [x] Abhinav Parbhakar
+
+## Meeting Minutes
+* Discussed timeline of completing tasks
+* Discussed implementation of classes and fragment navigation
+
+## Next Step
+* Complete assigned user stories
+* Co-ordinate to get working prototype for Part 3
 
 # Thursday, Nov 10, 2023
 
