@@ -98,6 +98,7 @@
 * Discussed final steps of Project Part 3
 * Co-ordinated remaining work of testing, uml, and mockup updates
 * Met afterwards online to complete work
+* Discussed making navigation more clear through addition of icons to bottom navbar
 
 ## Next Step
 * Determine user stories for Part 4
