@@ -21,13 +21,12 @@
 
 # Add Item
 
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/132b5d67-09c8-41d9-a22f-d496657fe5c0)
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/f1f68258-a1bc-4356-a70a-bfde7732af3d)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/5a417424-f48c-428e-9573-c4e754dca8e5)
 
 # Scanning
 
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/b2e3a4e3-6411-4835-ac15-cc55bacfd5f6)
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/c7e60743-80a1-4d42-bb29-d699b9acb825)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/31c07f6a-5ca5-4fba-8aa4-82cc5d56a856)
+
 
 # Settings
 
@@ -36,11 +35,11 @@
 
 # Tags 
 
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/fc02e4ec-9287-4b12-b98a-4738b17667aa)
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/5a9a0e23-d256-481b-8480-8e0bcbacf1da)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/8dc51313-72b4-490e-ac7a-130e2c1b8ff9)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/83e4f618-83d1-4d6c-b9c1-bbc8e374a382)
 
 # Sorting and Filtering
 
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/04fe0152-ae5c-4744-9b98-9822fe2757a5)
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/34730b0b-bdcc-4aa7-a3d9-89abeed363dd)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/9cccb5a3-fb8a-4e0e-88ce-2e877b4dcbcf)
 
