@@ -17,8 +17,7 @@
 
 # Edit Item
 
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/29ed3894-d4b8-4a66-ae15-e46c492059fd)
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/87b60df5-97db-4606-a6a1-179d63e6f290)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/e5a91347-cc8f-4323-aff3-7dbbee4bf629)
 
 # Add Item
 
