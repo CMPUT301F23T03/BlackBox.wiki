@@ -8,13 +8,13 @@
 
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/1a57ebf6-26fb-4ffb-ac10-e6bcf6726568)
 
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/9c6748ac-ee0b-4cb7-8739-17074d5ee51b)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/451268e7-0c41-4cbd-833a-1a39932942bb)
 
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/e6d121d6-c9ef-4ecf-b073-3f3b5040bcab)
 
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/eac56c2f-26a8-4d07-b407-82672893f0d1)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/042c8c7b-d760-4bfe-82bf-0103bbe50f88)
 
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/661e02bb-6c0a-407b-9032-734d42a1b4a8)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/f4dbffd1-c529-4420-a85b-2f4fe48bc57f)
 
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/c26b5789-93a2-4b0d-bc5a-7c286daaa974)
 
