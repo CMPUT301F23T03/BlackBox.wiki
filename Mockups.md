@@ -1,7 +1,7 @@
 # Home Page
+
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/f9a41387-bf28-4197-bf0e-9564baea4b9a)
-
-
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/c6497ca5-7c5e-428b-a65d-a5fce623b608)
 
 # Login
 
