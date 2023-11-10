@@ -101,7 +101,7 @@
 * Discussed making navigation more clear through addition of icons to bottom navbar
 
 ## Next Step
-* Determine user stories for Part 4
+* Determine assignment of user stories for Part 4
 * Review performance and reflect on how we can have done better
 * Make plans for how to do better in next sprint 
 
