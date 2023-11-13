@@ -106,3 +106,21 @@
 * Make plans for how to do better in next sprint 
 
 
+# Monday, Nov 13, 2023 (Sprint Planning)
+
+## Attendance
+- [ ] Peter Thai (excused)
+- [x] Riley Kinahan
+- [x] Andy Tran
+- [x] Sheikh Safwan Hossain
+- [X] Viet Chu
+- [x] Abhinav Parbhakar
+
+## Meeting Minutes 
+* Assigned new tasks to members for Part 4 (See product BackLog)
+* Members discussed about the workload they aim to complete during this sprint (Filter and User Profile) 
+* Members discussed about bugs and technical problems encountered
+
+## Next Step
+* Finish and note completion before next meeting (product BackLog)
+* Report bugs that are not included in User Story
