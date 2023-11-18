@@ -106,7 +106,7 @@
 * Make plans for how to do better in next sprint 
 
 
-# Monday, Nov 13, 2023 (Sprint Planning)
+# Monday, Nov 13, 2023 (Sprint Planning) -Reading Week
 
 ## Attendance
 - [ ] Peter Thai (excused)
@@ -124,3 +124,32 @@
 ## Next Step
 * Finish and note completion before next meeting (product BackLog)
 * Report bugs that are not included in User Story
+
+
+# Friday, Nov 17, 2023 (Sprint Review) -Reading Week
+
+## Attendance
+- [x] Peter Thai 
+- [x] Riley Kinahan
+- [x] Andy Tran
+- [ ] Sheikh Safwan Hossain (excused)
+- [X] Viet Chu
+- [x] Abhinav Parbhakar
+
+## Meeting Minutes 
+* Everyone went over and demoed newly implemented features.
+* Everyone went over the obstacles they encountered during their process.
+* Fixing up how members comment (update progress) on the product backlog.
+* Self-review performance (How to improve)
+
+## Takeaways
+* It's reading week, therefore, did not meet all of the set goals. However, good progress and foundation have been seen. 
+* Peter: Need to read the Story's requirements and Storyboard more carefully.
+* Viet, Andy, Riley: Spend more time on the project.
+* Abhinav: Have to update progress before any meeting => better time management. 
+
+## Next Step
+* Redo comments before the next meeting.
+* Finish unfinished tasks. 
+* Ask for help if encountering bugs.
+* Report bugs that are not included in the User Story
