@@ -153,3 +153,22 @@
 * Finish unfinished tasks. 
 * Ask for help if encountering bugs.
 * Report bugs that are not included in the User Story
+
+# Sunday, Nov 19, 2023 (Sprint Planning) -Reading Week
+
+## Attendance
+- [x] Peter Thai
+- [x] Riley Kinahan
+- [x] Andy Tran
+- [x] Sheikh Safwan Hossain
+- [X] Viet Chu
+- [x] Abhinav Parbhakar (late)
+
+## Meeting Minutes 
+* Assigned new tasks to members for Part 4 (See product BackLog)
+* Show updated backlog 
+* Members discussed the workload they aim to complete during this sprint. (Try to finish earlier than the deadline)
+
+## Next Step
+* Finish and note completion before next meeting (product BackLog)
+* Report bugs that are not included in User Story
