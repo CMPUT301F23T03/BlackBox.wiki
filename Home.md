@@ -32,5 +32,44 @@ Welcome to the BlackBox wiki!
 > * [Work distribution](https://github.com/CMPUT301F23T03/BlackBox/wiki/Work-Distribution)
 
 ### Part 3 : Half-Way Checkpoint
+## Work Distribution
+Viet
+
+Sheikh
+- Worked on adding the sort functionality of the inventory
+- Added the sort by date, value, make, tag, by ascending or descending order
+- Worked on the profile fragment XML layout
+
+Peter
+- Added a tag indicator to the inventory list
+- Created the dialogue for users to add and edit tags on an item
+- Created multi-selection allowing for deletion
+
+Andy
+-
+
+Riley
+- Created tag fragment
+- Did database work for adding tags and adding tags to items
+- Made tag indicator change color based on tag
+- Worked on database work for items (fixed issue with race conditions)
+- UML
+
+Abhinav
 
 ### Part 4 : Final Checkpoint
+## Work Distribution
+Viet
+- Added the camera and gallery function
+
+Sheikh
+- I added a new database collection that stores the image
+- I added a button and updated the xml to show the images and go to the fragment that will add picture
+
+Peter
+
+Andy
+
+Riley
+
+Abhinav
