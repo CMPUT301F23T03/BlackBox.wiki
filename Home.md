@@ -82,5 +82,10 @@ Andy
 - UML
 
 Riley
-
+- Worked on settings page (dark mode, resetting inventory)
+- Worked on displaying images in item list
+- Worked on setting up project credentials for Google sign-in with Firebase
+- Fixed errors related to filtering, listeners not detaching from fragments, UI problems when keyboard was displayed,
+and more
+- UML
 Abhinav
