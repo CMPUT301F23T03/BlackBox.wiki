@@ -10,10 +10,6 @@
 
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/03c53693-950b-49b3-9662-119507030120)
 
-# View Item
-
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/c11a0336-7a8d-4231-8c99-8acfaa7ba419)
-
 # Edit Item
 
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/5a20b789-6264-4e7b-94af-dd2cab1765b6)
