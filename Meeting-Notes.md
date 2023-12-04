@@ -172,3 +172,36 @@
 ## Next Step
 * Finish and note completion before next meeting (product BackLog)
 * Report bugs that are not included in User Story
+
+# Thursday, Nov 30, 2023 (Sprint Review)
+
+## Attendance
+- [x] Peter Thai
+- [x] Riley Kinahan
+- [x] Andy Tran
+- [x] Sheikh Safwan Hossain
+- [X] Viet Chu
+- [x] Abhinav Parbhakar
+
+## Meeting Minutes 
+* Evaluated remaining task, identified that only images and filtering still need to be completed
+* Also discussed how UML, mockups, and storyboards need to be updated 
+
+## Next Step
+* Finish our user stories and meet Saturday to discuss final touches
+
+# Saturday, Dec 2, 2023 (Final Sprint Planning)
+
+## Attendance
+- [x] Peter Thai
+- [x] Riley Kinahan
+- [x] Andy Tran
+- [x] Sheikh Safwan Hossain
+- [X] Viet Chu
+- [x] Abhinav Parbhakar
+
+## Meeting Minutes 
+* Discussed remaining work and made plans to finish UML and storyboard
+
+## Next Step
+* Meet tomorrow in small groups to finish work
