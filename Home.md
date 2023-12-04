@@ -63,7 +63,6 @@ Riley
 
 Abhinav
 
-## Work Distribution
 ### Part 4: Final Checkpoint
 Viet
 - Added the camera and gallery function
