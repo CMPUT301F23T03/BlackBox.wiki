@@ -66,7 +66,12 @@ Abhinav
 ### Part 4: Final Checkpoint
 ## Work Distribution
 Viet
-- Added the camera and gallery function
+- Added Web scraping and preprocessed barcode 
+- Added the camera and gallery function for attaching images to items
+- CRUD images for items.
+- Updating the recyclerview with images from database.
+- Added transition animations and hidden navigation bar
+- Updating mock-up and storyboard
 
 Sheikh
 - I added a new database collection that stores the image
