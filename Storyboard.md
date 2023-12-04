@@ -1,4 +1,4 @@
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/8822bc03-556d-4098-afdb-4489a93f130b)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/2217fea2-ef56-4bf6-80a3-d313937ca04d")
 
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/2ab27245-ee4c-4887-92ff-b2dcc3e0f606)
 
