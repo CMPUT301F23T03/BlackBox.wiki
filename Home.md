@@ -37,6 +37,9 @@ Welcome to the BlackBox wiki!
 ## Work Distribution
 ### Part 3: Half-Way Checkpoint
 Viet
+- Added the camera and gallery function for Scanning barcode
+- Added dynamic back button
+- Updated Mockups and StoryBoard
 
 Sheikh
 - Worked on adding the sort functionality of the inventory
@@ -65,9 +68,12 @@ Abhinav
 
 ### Part 4: Final Checkpoint
 Viet
-- Added the camera and gallery function
-- Updating the recyclerview with images from database
-- Updating mock up and storyboard
+- Added Web scraping and preprocessed barcode 
+- Added the camera and gallery function for attaching images to items
+- CRUD images for items.
+- Updating the recyclerview with images from database.
+- Added transition animations and hidden navigation bar
+- Updating mock-up and storyboard
 
 Sheikh
 - Added a new database collection that stores the image
