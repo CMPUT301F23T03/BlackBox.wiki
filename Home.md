@@ -34,8 +34,8 @@ Welcome to the BlackBox wiki!
 > * [Object-Oriented Analysis (CRC cards)](https://github.com/CMPUT301F23T03/BlackBox/wiki/CRC-Cards)
 > * [Work distribution](https://github.com/CMPUT301F23T03/BlackBox/wiki/Work-Distribution)
 
-### Part 3: Half-Way Checkpoint
 ## Work Distribution
+### Part 3: Half-Way Checkpoint
 Viet
 
 Sheikh
@@ -63,8 +63,8 @@ Riley
 
 Abhinav
 
-### Part 4: Final Checkpoint
 ## Work Distribution
+### Part 4: Final Checkpoint
 Viet
 - Added the camera and gallery function
 - Updating the recyclerview with images from database
