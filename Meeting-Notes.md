@@ -173,6 +173,24 @@
 * Finish and note completion before next meeting (product BackLog)
 * Report bugs that are not included in User Story
 
+# Thursday, Nov 23, 2023 (Sprint Review)
+
+## Attendance
+- [x] Peter Thai
+- [x] Riley Kinahan
+- [x] Andy Tran
+- [x] Sheikh Safwan Hossain
+- [X] Viet Chu
+- [x] Abhinav Parbhakar (late)
+
+## Meeting Minutes 
+* Authentication largely complete (Andy finished with tasks)
+* Still a lot of work to do on images and other fragments
+* Assigned most remaining user stories 
+
+## Next Steps
+* Work on user stories with priority on getting images working
+
 # Thursday, Nov 30, 2023 (Sprint Review)
 
 ## Attendance
@@ -184,7 +202,7 @@
 - [x] Abhinav Parbhakar
 
 ## Meeting Minutes 
-* Evaluated remaining task, identified that only images and filtering still need to be completed
+* Evaluated remaining tasks, identified that only images and filtering still need to be completed
 * Also discussed how UML, mockups, and storyboards need to be updated 
 
 ## Next Step
