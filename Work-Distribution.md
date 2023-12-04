@@ -32,3 +32,64 @@
 > * Helped with Storyboard
 > * Helped with CRC cards
 > * Helped with UI mockup
+
+### Part 3: Half-Way Checkpoint
+## Work Distribution
+Viet
+
+Sheikh
+- Worked on adding the sort functionality of the inventory
+- Added the sort by date, value, make, and tag, by ascending or descending order
+- Worked on the profile fragment XML layout
+
+Peter
+- Added a tag indicator to the inventory list
+- Created the dialogue for users to add and edit tags on an item
+- Created multi-selection allowing for deletion
+
+Andy
+- Worked on the main themed UI components
+- Worked on the main inventory list and the add/edit/delete functionalities of it
+- Worked on the Firestore database for storing the items
+- UML
+
+Riley
+- Created tag fragment
+- Did the database work for adding tags and adding tags to items
+- Made tag indicator change colour based on tag
+- Worked on database work for items (fixed issue with race conditions)
+- UML
+
+Abhinav
+
+### Part 4: Final Checkpoint
+## Work Distribution
+Viet
+- Added the camera and gallery function
+
+Sheikh
+- I added a new database collection that stores the image
+- I added a button and updated the XML to show the images and go to the fragment that will add the picture
+
+Peter
+- Multi-selection for tags 
+- Expense fragment
+- Updating mock up and storyboard
+
+
+Andy
+- Worked on Google authentication for sign-in/sign-out
+- Worked on profiles (creating a profile and edit a profile) and authorization
+- Worked on the Firestore database for storing profiles
+- UML
+
+Riley
+- Worked on settings page (dark mode, resetting inventory)
+- Worked on displaying images in item list
+- Worked on setting up project credentials for Google sign-in with Firebase
+- Fixed errors related to filtering, listeners not detaching from fragments, UI problems when keyboard was displayed,
+and more
+- UML
+
+Abhinav
+- Worked on filtering and search
