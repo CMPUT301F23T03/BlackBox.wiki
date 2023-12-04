@@ -204,9 +204,11 @@
 ## Meeting Minutes 
 * Evaluated remaining tasks, identified that only images and filtering still need to be completed
 * Also discussed how UML, mockups, and storyboards need to be updated 
+* Identified need for easier setup for authenticating signing key with database on different computers
 
 ## Next Step
 * Finish our user stories and meet Saturday to discuss final touches
+* Setup app to use a private keystore for signing app
 
 # Saturday, Dec 2, 2023 (Final Sprint Planning)
 
