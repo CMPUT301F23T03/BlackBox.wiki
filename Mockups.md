@@ -1,6 +1,7 @@
 # Home Page
 
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/2bb61ce1-2025-433a-9efe-412894cd2c27)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/79fd513f-5ef7-44fc-86c4-ba99b2d82781)
+
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/5cc887fa-e75d-4363-a3df-b443121f7d74)
 
 # Expense Page
