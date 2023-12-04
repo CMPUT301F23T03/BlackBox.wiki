@@ -202,13 +202,14 @@
 - [x] Abhinav Parbhakar
 
 ## Meeting Minutes 
-* Assigned new tasks to members for Part 4
+* Assigned remaining tasks to members 
 * Show updated backlog
 * Members discussed about bugs and technical problems encountered
 
 ## Next Step
 * Update storyboard and UML
-* Finish work before due date to review the app
+* Finish remaining issues
+* Finish work before due date to have time to review the app
 
 # Thursday, Nov 30, 2023 (Sprint Review)
 
