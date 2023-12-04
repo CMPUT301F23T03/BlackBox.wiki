@@ -61,6 +61,7 @@ Riley
 - UML
 
 Abhinav
+- Worked on filtering by make, date, and price
 
 ### Part 4: Final Checkpoint
 ## Work Distribution
@@ -92,4 +93,5 @@ and more
 - UML
 
 Abhinav
-- Worked on filtering and search
+- Worked on filtering by keyword search and tags
+- Worked on Search from main page
