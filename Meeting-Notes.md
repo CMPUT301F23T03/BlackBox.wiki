@@ -191,6 +191,25 @@
 ## Next Steps
 * Work on user stories with priority on getting images working
 
+# Thursday, Nov 25, 2023 (Sprint Planning)
+
+## Attendance
+- [x] Peter Thai
+- [x] Riley Kinahan
+- [x] Andy Tran
+- [x] Sheikh Safwan Hossain
+- [X] Viet Chu
+- [x] Abhinav Parbhakar
+
+## Meeting Minutes 
+* 
+* 
+* 
+
+## Next Step
+* 
+*
+
 # Thursday, Nov 30, 2023 (Sprint Review)
 
 ## Attendance
