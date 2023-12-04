@@ -24,20 +24,20 @@ Welcome to the BlackBox wiki!
 ### Part 1
 > * [Team](https://github.com/CMPUT301F23T03/BlackBox/blob/main/doc/team.txt)
 
-### Part 2 : Preparation
+### Part 2: Preparation
 > * [Product Back Log](https://github.com/orgs/CMPUT301F23T03/projects/1)
 > * [Mock-up](https://github.com/CMPUT301F23T03/BlackBox/wiki/Mockups)
 > * [Storyboard](https://github.com/CMPUT301F23T03/BlackBox/wiki/Storyboard)
 > * [Object-Oriented Analysis (CRC cards)](https://github.com/CMPUT301F23T03/BlackBox/wiki/CRC-Cards)
 > * [Work distribution](https://github.com/CMPUT301F23T03/BlackBox/wiki/Work-Distribution)
 
-### Part 3 : Half-Way Checkpoint
+### Part 3: Half-Way Checkpoint
 ## Work Distribution
 Viet
 
 Sheikh
 - Worked on adding the sort functionality of the inventory
-- Added the sort by date, value, make, tag, by ascending or descending order
+- Added the sort by date, value, make, and tag, by ascending or descending order
 - Worked on the profile fragment XML layout
 
 Peter
@@ -46,32 +46,36 @@ Peter
 - Created multi-selection allowing for deletion
 
 Andy
-- Worked on main themed UI components
+- Worked on the main themed UI components
 - Worked on the main inventory list and the add/edit/delete functionalities of it
 - Worked on the Firestore database for storing the items
 - UML
 
 Riley
 - Created tag fragment
-- Did database work for adding tags and adding tags to items
-- Made tag indicator change color based on tag
+- Did the database work for adding tags and adding tags to items
+- Made tag indicator change colour based on tag
 - Worked on database work for items (fixed issue with race conditions)
 - UML
 
 Abhinav
 
-### Part 4 : Final Checkpoint
+### Part 4: Final Checkpoint
 ## Work Distribution
 Viet
 - Added the camera and gallery function
 
 Sheikh
 - I added a new database collection that stores the image
-- I added a button and updated the xml to show the images and go to the fragment that will add picture
+- I added a button and updated the XML to show the images and go to the fragment that will add the picture
 
 Peter
 
 Andy
+- Worked on Google authentication for sign-in/sign-out
+- Worked on profiles (creating a profile and edit a profile) and authorization
+- Worked on the Firestore database for storing profiles
+- UML
 
 Riley
 
