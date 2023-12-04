@@ -36,6 +36,9 @@
 ### Part 3: Half-Way Checkpoint
 ## Work Distribution
 Viet
+- Added the camera and gallery function for Scanning barcode
+- Added dynamic back button
+- Updated Mockups and StoryBoard
 
 Sheikh
 - Worked on adding the sort functionality of the inventory
