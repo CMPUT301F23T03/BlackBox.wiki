@@ -40,5 +40,5 @@
 
 # Sorting and Filtering
 
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/04fe0152-ae5c-4744-9b98-9822fe2757a5)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/086dc21f-7487-426c-ac36-7af433fee39e)
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/0df46d8d-4060-4ca0-bb0d-064b560d1886)
