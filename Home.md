@@ -46,7 +46,10 @@ Peter
 - Created multi-selection allowing for deletion
 
 Andy
--
+- Worked on main themed UI components
+- Worked on the main inventory list and the add/edit/delete functionalities of it
+- Worked on the Firestore database for storing the items
+- UML
 
 Riley
 - Created tag fragment
