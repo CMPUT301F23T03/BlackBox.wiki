@@ -3,6 +3,9 @@
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/2bb61ce1-2025-433a-9efe-412894cd2c27)
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/5cc887fa-e75d-4363-a3df-b443121f7d74)
 
+# Expense Page
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/8593d404-797e-45af-bfc3-0d98ef52cbc8)
+
 # Login
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/f680726b-c8b1-4e82-b5b3-a48e041ae185)
 
