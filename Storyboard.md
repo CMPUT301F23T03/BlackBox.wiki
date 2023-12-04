@@ -8,7 +8,7 @@
 
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/ba502e48-9f83-4d8c-bb7a-78f1f9f0a758)
 
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/451268e7-0c41-4cbd-833a-1a39932942bb)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/84a5a0f4-072d-49b5-b7b7-30134c867368)
 
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/500dd708-ff93-45da-88b0-2dded755d086)
 
