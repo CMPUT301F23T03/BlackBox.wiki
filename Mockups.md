@@ -1,7 +1,7 @@
 # Home Page
 
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/f9a41387-bf28-4197-bf0e-9564baea4b9a)
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/c6497ca5-7c5e-428b-a65d-a5fce623b608)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/2bb61ce1-2025-433a-9efe-412894cd2c27)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/5cc887fa-e75d-4363-a3df-b443121f7d74)
 
 # Login
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/f680726b-c8b1-4e82-b5b3-a48e041ae185)
