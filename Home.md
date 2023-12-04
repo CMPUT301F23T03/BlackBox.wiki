@@ -14,11 +14,14 @@ Welcome to the BlackBox wiki!
 > * [12-October-2023](https://github.com/CMPUT301F23T03/BlackBox/wiki/Meeting-Notes#thursday-oct-17-2023)
 > * [19-October-2023](https://github.com/CMPUT301F23T03/BlackBox/wiki/Meeting-Notes#thursday-oct-19-2023)
 > * [26-October-2023](https://github.com/CMPUT301F23T03/BlackBox/wiki/Meeting-Notes#thursday-oct-26-2023)
-> * [2-November-2023](https://github.com/CMPUT301F23T03/BlackBox/wiki/Meeting-Notes#thursday-nov-2-2023)
+> * [02-November-2023](https://github.com/CMPUT301F23T03/BlackBox/wiki/Meeting-Notes#thursday-nov-2-2023)
 > * [10-November-2023](https://github.com/CMPUT301F23T03/BlackBox/wiki/Meeting-Notes#thursday-nov-10-2023)
 > * [13-November-2023](https://github.com/CMPUT301F23T03/BlackBox/wiki/Meeting-Notes#monday-nov-13-2023-sprint-planning--reading-week)
 > * [17-November-2023](https://github.com/CMPUT301F23T03/BlackBox/wiki/Meeting-Notes#friday-nov-17-2023-sprint-review--reading-week)
 > * [19-November-2023](https://github.com/CMPUT301F23T03/BlackBox/wiki/Meeting-Notes#sunday-nov-19-2023-sprint-planning--reading-week)
+> * [23-November-2023](https://github.com/CMPUT301F23T03/BlackBox/wiki/Meeting-Notes#thursday-nov-23-2023-sprint-review)
+> * [30-November-2023](https://github.com/CMPUT301F23T03/BlackBox/wiki/Meeting-Notes#thursday-nov-30-2023-sprint-review)
+> * [02-December-2023](https://github.com/CMPUT301F23T03/BlackBox/wiki/Meeting-Notes#saturday-dec-2-2023-final-sprint-planning)
 
 # Project Milestones
 ### Part 1
@@ -64,10 +67,13 @@ Abhinav
 ## Work Distribution
 Viet
 - Added the camera and gallery function
+- Updating the recyclerview with images from database
+- Updating mock up and storyboard
 
 Sheikh
-- I added a new database collection that stores the image
-- I added a button and updated the XML to show the images and go to the fragment that will add the picture
+- Added a new database collection that stores the image
+- Added a button and updated the XML to show the images and go to the fragment that will add the picture
+- Display the picture on recyclerview
 
 Peter
 - Multi-selection for tags 
