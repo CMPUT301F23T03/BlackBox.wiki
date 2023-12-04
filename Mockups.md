@@ -4,8 +4,7 @@
 ![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/c6497ca5-7c5e-428b-a65d-a5fce623b608)
 
 # Login
-
-![image](https://github.com/CMPUT301F23T03/BlackBox/assets/93409223/534a585b-71de-4e08-a157-987f50b96938)
+![image](https://github.com/CMPUT301F23T03/BlackBox/assets/51303643/f680726b-c8b1-4e82-b5b3-a48e041ae185)
 
 # Profile
 
