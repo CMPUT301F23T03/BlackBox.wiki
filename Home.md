@@ -70,6 +70,10 @@ Sheikh
 - I added a button and updated the XML to show the images and go to the fragment that will add the picture
 
 Peter
+- Multi-selection for tags 
+- Expense fragment
+- Updating mock up and storyboard
+
 
 Andy
 - Worked on Google authentication for sign-in/sign-out
