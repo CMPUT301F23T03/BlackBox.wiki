@@ -80,12 +80,12 @@ Sheikh
 - Added a new database collection that stores the image
 - Added a button and updated the XML to show the images and go to the fragment that will add the picture
 - Display the picture on recyclerview
+- Updating mock up and storyboard
 
 Peter
 - Multi-selection for tags 
 - Expense fragment
 - Updating mock up and storyboard
-
 
 Andy
 - Worked on Google authentication for sign-in/sign-out
