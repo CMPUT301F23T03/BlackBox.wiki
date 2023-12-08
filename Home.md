@@ -75,6 +75,7 @@ Viet
 - Updating the recyclerview with images from database.
 - Added transition animations and hidden navigation bar
 - Updating mock-up and storyboard
+- Hosted sprint planning and reviews. 
 
 Sheikh
 - Added a new database collection that stores the image
